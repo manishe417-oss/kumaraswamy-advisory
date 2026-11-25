@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Water and Green Cover Advisory
 Kumaraswamy Layout, Bengaluru (2023–2025).
 
@@ -25,3 +26,6 @@ Create a Python Web Service connected to the repository. Build: `pip install -r 
 
 ## Architecture and limitations
 The original HTML computes interactive scenarios using its embedded cleaned time series. The independent FastAPI endpoints compute scenarios from the CSV (with their own interpolation); results may differ. Images are served from the supplied PNGs via FastAPI. No live satellite retrieval, database, or LLM is configured. Forecasts and conservation assumptions are indicative.
+=======
+# kumaraswamy-advisory
+>>>>>>> c499ddeb008c37e3168fb41a2bdd21ef416d0046
